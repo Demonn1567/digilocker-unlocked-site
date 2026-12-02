@@ -1,0 +1,1 @@
+import{i as e}from"./lib-CUIbXmO1.js";function t(){let[t]=e(),n=t.get(`state`);return n===`loading`||n===`empty`||n===`error`||n===`offline`?n:`default`}export{t};

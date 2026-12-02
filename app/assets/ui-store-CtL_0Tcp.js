@@ -1,0 +1,1 @@
+import{t as e}from"./react-7iLNx9K4.js";var t=e(function(e){return{shareOpen:!1,shareNonce:0,sharePreset:{},searchOpen:!1,openShare(t={}){e(function(e){return{shareOpen:!0,sharePreset:t,shareNonce:e.shareNonce+1}})},closeShare(){e({shareOpen:!1})},setSearchOpen(t){e({searchOpen:t})}}});export{t};

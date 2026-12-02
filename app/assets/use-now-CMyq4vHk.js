@@ -1,0 +1,1 @@
+import{i as e,n as t}from"./jsx-runtime-DyZJNswf.js";var n=e(t(),1);function r(){return Date.now()}function i(e=3e4){let[t,i]=(0,n.useState)(r);return(0,n.useEffect)(function(){let t=window.setInterval(function(){i(r())},e);return function(){window.clearInterval(t)}},[e]),t}export{i as t};

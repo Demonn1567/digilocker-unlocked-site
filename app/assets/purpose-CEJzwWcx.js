@@ -1,0 +1,1 @@
+import{i as e}from"./catalogue-GohvvaUl.js";var t=[{en:`Hackathon eligibility`,hi:`हैकाथॉन पात्रता`},{en:`Hostel verification`,hi:`हॉस्टल सत्यापन`}];function n(n,r){if(r===`en`)return n;for(let r of[...e,...t])if(r.en===n)return r.hi;return n}export{n as t};
